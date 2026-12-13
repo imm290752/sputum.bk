@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8dce8">
+  <title>SPUTIP COOKIE — A little cookie world</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="sparkle sparkle-one">✦</div><div class="sparkle sparkle-two">♡</div><div class="sparkle sparkle-three">✧</div>
+  <div class="site-shell">
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="SPUTIP home"><span class="brand-star">✿</span><span>SPUTIP</span><small>COOKIE CLUB</small></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="เปิดเมนู">☰</button>
+      <nav id="mainNav">
+        <a href="#home">HOME</a><a href="#menu">COOKIE MENU</a><a href="#order">ORDER</a><a href="#member">MEMBER</a><a href="#track">TRACK</a><a href="#contact">CONTACT</a><a href="#admin">ADMIN</a>
+      </nav>
+      <a class="cart-pill" href="#order">♡ CART <span id="cartCount">0</span></a>
+    </header>
+
+    <main>
+      <section class="hero panel" id="home">
+        <div class="hero-copy">
+          <span class="eyebrow">✧ FRESHLY BAKED WITH LOVE ✧</span>
+          <h1>A LITTLE COOKIE<br><em>WORLD</em> ♡</h1>
+          <p>ขอต้อนรับเข้าสู่โลกคุกกี้ของ SPUTIP<br>คุกกี้โฮมเมดที่ตั้งใจทำให้ทุกคำพิเศษ</p>
+          <a class="button button-dark" href="#menu">DISCOVER OUR COOKIES <span>↗</span></a>
+          <div class="hero-note">♡ baked for your happy days ♡</div>
+        </div>
+        <div class="hero-art">
+          <div class="hero-sticker sticker-top">SOFT<br>& CHEWY!</div>
+          <div class="cookie-illustration"><span>🍪</span></div>
+          <div class="hero-sticker sticker-bottom">MADE<br>WITH LOVE</div>
+          <div class="doodle-star">✦</div>
+        </div>
+        <div class="hero-bottom">EST. WITH LOVE · SPUTIP COOKIE CLUB · EST. WITH LOVE</div>
+      </section>
+
+      <section class="intro-grid">
+        <aside class="side-card panel">
+          <div class="side-title">♡ LITTLE MENU ♡</div>
+          <a href="#home">✿ Home</a><a href="#menu">✿ Our cookies</a><a href="#order">✿ Place an order</a><a href="#member">✿ My rewards</a><a href="#track">✿ Track order</a><a href="#contact">✿ Contact us</a>
+          <div class="mini-banner"><span>♡</span><b>HAVE A<br>SWEET DAY!</b><span>✧</span></div>
+          <p class="tiny">A tiny cookie shop with a big heart.</p>
+        </aside>
+        <div class="welcome-card panel">
+          <span class="eyebrow">WELCOME TO SPUTIP</span>
+          <h2>Sweet things<br>are waiting for you!</h2>
+          <p>เลือกคุกกี้ที่ชอบ แล้วสั่งซื้อได้ง่าย ๆ ผ่านแบบฟอร์มของเรา</p>
+          <div class="welcome-photo" role="img" aria-label="คุกกี้ช็อกโกแลตชิป">🍪 🍪 🍪</div>
+          <a href="#menu" class="text-link">LET'S GET SOME COOKIES →</a>
+        </div>
+        <aside class="side-card panel news-card">
+          <div class="side-title">✧ COOKIE NEWS ✧</div>
+          <div class="news-icon">🎀</div>
+          <b>Freshly baked<br>just for you!</b>
+          <p class="tiny">Check our menu and send your order anytime.</p>
+          <div class="dashed-line"></div>
+          <b>FOLLOW US ♡</b>
+          <a href="https://www.instagram.com/sputip.bk/" target="_blank" rel="noopener">◎ Instagram</a>
+          <a href="https://line.me/ti/p/KlG6dCVhZ-" target="_blank" rel="noopener">☏ LINE</a>
+        </aside>
+      </section>
+
+      <section class="section" id="menu">
+        <div class="section-heading"><span class="eyebrow">MADE FOR COOKIE LOVERS</span><h2>♡ OUR COOKIE MENU ♡</h2><p>เลือกความอร่อยที่ใช่สำหรับคุณ</p></div>
+        <div class="product-grid" id="productGrid">
+          <article class="product-card panel"><div class="product-art art-original">🍪</div><span class="product-tag">BEST LOVED</span><h3>Original Cookie</h3><p>Classic chocolate chip</p><div class="product-bottom"><strong>฿ —</strong><button class="add-button" data-product="Original Cookie">ADD +</button></div></article>
+          <article class="product-card panel"><div class="product-art art-smore">🍫</div><span class="product-tag">SWEET & TOASTY</span><h3>S'more Cookie</h3><p>Chocolate & marshmallow</p><div class="product-bottom"><strong>฿ —</strong><button class="add-button" data-product="S'more Cookie">ADD +</button></div></article>
+          <article class="product-card panel"><div class="product-art art-nutella">🤎</div><span class="product-tag">CHOCOLATE LOVE</span><h3>Nutella Cookie</h3><p>Chocolate hazelnut</p><div class="product-bottom"><strong>฿ —</strong><button class="add-button" data-product="Nutella Cookie">ADD +</button></div></article>
+          <article class="product-card panel"><div class="product-art art-matcha">🍵</div><span class="product-tag">A LITTLE SPECIAL</span><h3>Matcha Cookie</h3><p>Matcha & white chocolate</p><div class="product-bottom"><strong>฿ —</strong><button class="add-button" data-product="Matcha Cookie">ADD +</button></div></article>
+        </div>
+        <p class="setup-note">* ราคาและรูปสินค้าเป็นช่องตัวอย่าง สามารถแก้ไขได้ในไฟล์ <code>app.js</code></p>
+      </section>
+
+      <section class="order-section section" id="order">
+        <div class="section-heading"><span class="eyebrow">YOUR COOKIE JOURNEY</span><h2>♡ ORDER FORM ♡</h2><p>กรอกข้อมูลให้ครบ แล้วส่งคำสั่งซื้อได้เลย</p></div>
+        <form id="orderForm" class="order-layout">
+          <div class="form-column">
+            <div class="form-card panel">
+              <h3><span>01</span> YOUR DETAILS</h3>
+              <div class="field-grid">
+                <label>ชื่อ-นามสกุล<input name="customerName" required placeholder="ชื่อของคุณ"></label>
+                <label>เบอร์โทรศัพท์<input name="phone" required inputmode="tel" pattern="[0-9+() -]{9,16}" placeholder="08X-XXX-XXXX"></label>
+                <label class="full">Instagram Username<input name="instagram" required placeholder="@yourusername"></label>
+              </div>
+              <p class="hint">ใช้ Instagram เป็นชื่อสมาชิก และระบบจะสร้างรหัสสมาชิกภายในให้อัตโนมัติ</p>
+            </div>
+
+            <div class="form-card panel">
+              <h3><span>02</span> YOUR COOKIES</h3>
+              <div id="orderItems" class="order-items"></div>
+              <div class="add-more"><a href="#menu">+ เลือกคุกกี้จากเมนู</a></div>
+            </div>
+
+            <div class="form-card panel">
+              <h3><span>03</span> PICKUP / DELIVERY</h3>
+              <label>เลือกพื้นที่รับสินค้า
+                <select name="area" id="areaSelect" required><option value="">-- เลือกพื้นที่ --</option><option value="สุพรรณบุรี">รับสินค้าในจังหวัดสุพรรณบุรี</option><option value="ต่างจังหวัด">จัดส่งต่างจังหวัด</option></select>
+              </label>
+              <div id="suphanFields" class="conditional-fields hidden">
+                <label>เลือกจุดรับสินค้า
+                  <select name="pickupPoint" id="pickupPoint"><option value="">-- เลือกจุดรับ --</option><option>โรงเรียนสหวิทย์</option><option>โรงเรียนสงวนหญิง</option><option value="อื่นๆ">อื่นๆ</option></select>
+                </label>
+                <label id="otherPlaceWrap" class="hidden">ระบุสถานที่นัดรับ<input name="otherPlace" id="otherPlace" placeholder="พิมพ์สถานที่ที่ต้องการรับ"></label>
+              </div>
+              <div id="shippingFields" class="conditional-fields hidden">
+                <label>ที่อยู่จัดส่ง<textarea name="shippingAddress" id="shippingAddress" rows="4" placeholder="บ้านเลขที่ ถนน ตำบล/แขวง อำเภอ/เขต จังหวัด รหัสไปรษณีย์"></textarea></label>
+              </div>
+              <label>วันที่ต้องการรับสินค้า / วันที่จัดส่ง<input type="date" name="desiredDate" id="desiredDate" required><small class="hint">ต้องสั่งล่วงหน้าอย่างน้อย 3 วัน (ระบบปิดวันที่ย้อนหลังและวันที่ยังไม่ถึงกำหนด)</small></label>
+              <label>หมายเหตุเพิ่มเติม<textarea name="note" rows="2" placeholder="รายละเอียดเพิ่มเติม (ถ้ามี)"></textarea></label>
+            </div>
+
+            <div class="form-card panel">
+              <h3><span>04</span> PAYMENT</h3>
+              <div class="payment-options">
+                <label class="payment-option"><input type="radio" name="payment" value="โอนเงิน" checked><span>▦</span><b>โอนเงิน</b></label>
+                <label class="payment-option"><input type="radio" name="payment" value="เงินสด"><span>฿</span><b>เงินสด</b></label>
+              </div>
+              <div id="transferFields">
+                <div class="payment-placeholder"><b>♡ ข้อมูลบัญชี / QR รับชำระเงิน</b><p>ใส่ QR Code หรือข้อมูลบัญชีของร้านตรงนี้ก่อนเปิดใช้งานจริง</p><span>พื้นที่สำหรับ QR CODE</span></div>
+                <label class="upload-label">แนบสลิปการโอน (ถ้ามี)<input type="file" name="slip" id="slip" accept="image/png,image/jpeg,image/webp"></label>
+                <div id="slipPreview" class="slip-preview"></div>
+              </div>
+              <p class="hint">หมายเหตุ: เวอร์ชันตัวอย่างนี้ยังไม่ตรวจสอบเงินเข้าอัตโนมัติ การแนบสลิปเป็นเพียงข้อมูลประกอบให้ร้านตรวจสอบ</p>
+            </div>
+          </div>
+
+          <aside class="summary-column">
+            <div class="summary-card panel">
+              <h3>♡ ORDER SUMMARY</h3>
+              <div id="summaryLines"><p class="muted">ยังไม่มีสินค้าในตะกร้า</p></div>
+              <div class="summary-total"><span>ยอดรวมสินค้า</span><strong id="subtotal">฿0</strong></div>
+              <div class="summary-total"><span>ค่าจัดส่ง</span><strong id="shippingFee">฿0</strong></div>
+              <div class="summary-grand"><span>TOTAL</span><strong id="grandTotal">฿0</strong></div>
+              <p class="hint">ราคาสินค้าและค่าจัดส่งต้องตั้งค่าใน app.js</p>
+              <button class="button button-dark submit-button" type="submit">♡ SUBMIT ORDER</button>
+              <p class="tiny center">ตรวจสอบข้อมูลก่อนส่งคำสั่งซื้อ</p>
+            </div>
+            <div class="reward-mini panel">
+              <span>✦ MEMBER REWARDS ✦</span><b>฿20 = 1 POINT</b><p>ครบ 15 แต้ม แลกรับ Original Cookie ฟรี 1 ชิ้น</p><a href="#member">SEE MY REWARDS →</a>
+            </div>
+          </aside>
+        </form>
+        <div id="orderSuccess" class="success-card panel hidden" role="status"></div>
+      </section>
+
+      <section class="member-section section" id="member">
+        <div class="section-heading"><span class="eyebrow">A LITTLE THANK YOU</span><h2>♡ SPUTIP MEMBER ♡</h2><p>ทุกการสนับสนุนมีความหมาย ขอบคุณที่เป็นส่วนหนึ่งของเรา</p></div>
+        <div class="member-layout">
+          <div class="member-card">
+            <div class="member-card-top"><span>SPUTIP</span><span>COOKIE CLUB ✿</span></div>
+            <div class="member-star">✦</div>
+            <div class="member-label">MEMBER CARD</div>
+            <div class="member-name" id="memberDisplayName">YOUR INSTAGRAM</div>
+            <div class="member-card-bottom"><span>MEMBER ID</span><b id="memberIdDisplay">—</b></div>
+          </div>
+          <div class="member-info panel">
+            <h3>MY REWARDS ♡</h3>
+            <label>Instagram Username<input id="memberInstagram" placeholder="@yourusername"></label>
+            <label>เบอร์โทรศัพท์ที่ใช้สั่งซื้อ<input id="memberPhone" inputmode="tel" placeholder="เบอร์โทรศัพท์"></label>
+            <button class="button button-dark" id="lookupMember" type="button">CHECK MY POINTS</button>
+            <div class="points-display"><strong id="pointsValue">—</strong><span>POINTS</span></div>
+            <div class="progress-track"><div id="pointsProgress"></div></div>
+            <p id="pointsMessage" class="hint">กรอก Instagram และเบอร์โทรศัพท์เพื่อดูข้อมูลสมาชิกในเครื่องนี้</p>
+            <div class="reward-rule">20 บาท = 1 แต้ม · ครบ 15 แต้ม = Original Cookie ฟรี 1 ชิ้น</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="track">
+        <div class="section-heading"><span class="eyebrow">WHERE IS MY COOKIE?</span><h2>♡ TRACK MY ORDER ♡</h2><p>ตรวจสอบสถานะคำสั่งซื้อด้วยเลขออเดอร์และเบอร์โทรศัพท์</p></div>
+        <div class="member-info panel" style="max-width:560px;margin:auto">
+          <label>เลขคำสั่งซื้อ<input id="trackOrderId" placeholder="เช่น ST12345678"></label>
+          <label>เบอร์โทรศัพท์<input id="trackPhone" inputmode="tel" placeholder="เบอร์ที่ใช้สั่งซื้อ"></label>
+          <button class="button button-dark" id="trackOrderBtn" type="button">CHECK ORDER STATUS</button>
+          <div id="trackResult" class="hint"></div>
+        </div>
+      </section>
+
+      <section class="section" id="admin">
+        <div class="section-heading"><span class="eyebrow">STORE MANAGEMENT</span><h2>♡ ADMIN CORNER ♡</h2><p>พื้นที่สำหรับเจ้าของร้าน SPUTIP</p></div>
+        <div class="member-info panel" style="max-width:900px;margin:auto">
+          <div id="adminLoginBox">
+            <label>รหัสผ่านผู้ดูแล<input id="adminPassword" type="password" placeholder="Admin password"></label>
+            <button class="button button-dark" id="adminLoginBtn" type="button">ADMIN LOGIN</button>
+            <p class="hint">ระบบหลังบ้านจะใช้งานได้เมื่อ Deploy ผ่าน Google Apps Script และตั้งค่ารหัสผ่านผู้ดูแลแล้ว</p>
+          </div>
+          <div id="adminDashboard" class="hidden">
+            <div class="admin-toolbar"><b>ORDER MANAGEMENT</b><button class="add-button" id="adminRefresh" type="button">REFRESH</button></div>
+            <div id="adminOrders"><p class="muted">ยังไม่มีข้อมูล</p></div>
+            <hr>
+            <b>PRODUCT SETTINGS</b>
+            <div id="adminProducts"></div>
+            <button class="button button-dark" id="adminSaveProducts" type="button">SAVE PRODUCT PRICES</button>
+            <p class="hint">แต้มจะถูกเพิ่มเมื่อผู้ดูแลเปลี่ยนสถานะออเดอร์เป็น “สำเร็จ / รับสินค้าแล้ว” เท่านั้น</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section section" id="contact">
+        <div class="section-heading"><span class="eyebrow">SAY HELLO!</span><h2>♡ CONTACT SPUTIP ♡</h2><p>มีคำถามเกี่ยวกับคุกกี้หรือออเดอร์ ติดต่อเราได้เลย</p></div>
+        <div class="contact-grid">
+          <a class="contact-card panel" href="https://line.me/ti/p/KlG6dCVhZ-" target="_blank" rel="noopener"><span>☏</span><b>LINE</b><small>แชตกับ SPUTIP</small><em>CONTACT →</em></a>
+          <a class="contact-card panel" href="https://www.instagram.com/sputip.bk/" target="_blank" rel="noopener"><span>◎</span><b>INSTAGRAM</b><small>@sputip.bk</small><em>FOLLOW →</em></a>
+          <a class="contact-card panel" href="tel:0885555484"><span>♡</span><b>TELEPHONE</b><small>088-555-5484</small><em>CALL →</em></a>
+        </div>
+      </section>
+    </main>
+
+    <footer><div class="footer-logo">✿ SPUTIP ✿</div><p>A LITTLE COOKIE WORLD MADE WITH LOVE</p><small>© <span id="year"></span> SPUTIP COOKIE CLUB · ALL SWEET THINGS RESERVED</small></footer>
+  </div>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
